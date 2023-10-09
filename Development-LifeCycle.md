@@ -19,7 +19,12 @@ Ondertussen ben ik ook bezig met een design in Figma om het eindidee nog meer vo
 
 # Bouwen
 
-Na het schetsen is het tijd om het idee om te zetten naar een werkende website. Ik begin met de onderdelen en alle teksten van de breakdownschets in de html te plaatsen. Hierna ga ik stap voor stap beginnen met de css van de home pagina. Ik begin met het maken van een mobiele site die ik met @media responsive maak voor de grotere schermen.
+Na het schetsen is het tijd om het idee om te zetten naar een werkende website. Ik begin met de onderdelen en alle teksten van de breakdownschets in de html te plaatsen. Hierna ga ik stap voor stap beginnen met de css van de home pagina. Ik begin met het maken van een mobiele site die ik met @media responsive maak voor de grotere schermen. Bij het coderen zijn er 5 conventies waar ik mij aan houd.
+* **Multimedia fallback:** Provide alternative contents for multimedia.
+* **HTML quotation marks:** When quoting attributes values, use double quotation marks.
+* **General formating:** Use a new line for every block, list, or table element, and indent every such child element.
+* **Class name style:** Use class names that are as short as possible but as long as necessary.
+* **Property name stops:** Use a space after a property name’s colon.
 
 # Integreren
 
